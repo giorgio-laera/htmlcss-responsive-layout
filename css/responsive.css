@@ -36,3 +36,53 @@ ul{
     float: left;
 }
 }
+
+/* mod desktop */
+@media screen and (min-width: 992px){
+    main{
+        padding: 40px 50px;
+    }
+.recipe-name{
+    font-size: 50px;
+}
+ul{
+    display:block ;
+}
+    .recipe-card{
+        display: flex;
+     
+    }
+    .recipe-video{
+        width: 100%;
+         background-size:contain;
+    }
+.recipe-video iframe {
+    
+    width: 100%;
+     
+}
+.recipe-info {
+    width: 40%;
+    
+}
+.social-networks .label  {
+    display: inline-block;
+    
+}
+    .fab {
+        margin: 0px 10px;
+        padding-left: 8px;
+    }
+    .label{
+        padding-right: 8px;
+    }
+    /* footer */
+    footer{
+        display: flex;
+        justify-content: space-between;
+
+    }
+    address{
+        text-align: left;
+    }
+}
